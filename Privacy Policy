@@ -1,0 +1,51 @@
+01. Who this policy covers
+This Privacy Policy applies to the mobile game Gravity Dodge (the "App"), developed by NullToken / PreFreeze ("we," "us," or "the developer"). It explains what information the App collects, how it is used, and the choices you have. By downloading or using the App, you agree to the practices described here.
+
+02. Information the app itself collects
+None. Gravity Dodge does not require account creation or sign-in, does not connect to the internet during gameplay, and does not include any analytics, tracking, or crash-reporting software. We do not collect your name, email address, location, contacts, photos, or any other personal information.
+
+03. Information stored on your device
+The App saves a small local file on your device containing:
+
+Your high score
+The number of in-game coins you've collected
+Which cosmetic ball skins you've unlocked and which one is selected
+This data never leaves your device. It is not transmitted to us, to Google, or to any third party. It is only used to remember your progress between play sessions. It is included in whatever backup mechanism your device's operating system provides (e.g. your own Google account backup), which is controlled by you, not by us.
+
+04. Information collected once ads are enabled Planned
+This section describes what will be true once the App integrates Google AdMob for advertising, as documented in the App's roadmap. It does not apply to the current build, which shows no ads.
+
+Once enabled, the App will use Google AdMob to display banner, interstitial, and/or rewarded video ads. To deliver and measure ads, Google AdMob and its partners may automatically collect:
+
+Advertising ID and other device identifiers — used to serve and measure ads and limit how often you see the same one.
+IP address and approximate, coarse location derived from it — used for general ad targeting and fraud prevention (the App does not request precise GPS location).
+Ad interaction data — such as which ads were shown, viewed, or clicked, and basic device/app information (device model, OS version, app version) used for ad delivery and analytics.
+This information is collected by Google, not by us directly, and is subject to Google's Privacy Policy and (for the ad SDK specifically) Google AdMob's data disclosure. You can limit ad personalization at any time in your device settings (see Section 10).
+
+05. How information is used
+Locally stored progress data (Section 3) is used solely to run the game — restoring your score, coins, and skins when you reopen the App. Once ads are enabled, advertising data (Section 4) is used by Google to select, deliver, measure, and prevent fraud on the ads shown in the App, and to cap how often you see repeat ads. We do not use any information for profiling, marketing communications, or any purpose you haven't been told about here.
+
+06. Sharing of information
+We do not sell your information, because we do not collect any to sell. Currently, no data is shared with anyone, because none is transmitted off your device. Once ads are enabled, the advertising identifiers and interaction data described in Section 4 will be shared with Google (as the AdMob provider) and, through Google's ad exchange, potentially with third-party advertisers and ad-measurement partners, solely for ad delivery and measurement.
+
+07. Data retention & deletion
+Local progress data stays on your device until you clear the App's storage or uninstall the App — either of which deletes it immediately and permanently. Because we operate no servers or accounts, there is no copy of your data anywhere for us to delete on request. Once ads are enabled, advertising identifier data is retained by Google according to Google's own retention practices; resetting your device's advertising ID (see Section 10) effectively severs any link to prior ad activity.
+
+08. Security
+Because the current build stores data only locally and transmits nothing, there is no data-in-transit to protect. Once ads are enabled, all communication with Google's ad services uses industry-standard encryption (HTTPS/TLS), handled entirely by the AdMob SDK.
+
+09. Children's privacy
+Gravity Dodge is not directed at children under 13 and we do not knowingly collect personal information from children. If the App's audience or content rating changes such that it is likely to be used by children, we will configure AdMob to request only non-personalized, child-directed ads for that audience in compliance with the Google Play Families Policy and the Children's Online Privacy Protection Act (COPPA), and will update this policy accordingly.
+
+10. Your rights & choices
+Access & deletion: since all progress data lives only on your device, you have full control — clear the App's storage or uninstall it to erase it instantly.
+Ad personalization: once ads are enabled, you can opt out of personalized advertising or reset your advertising identifier at any time in your device settings (Android: Settings → Google → Ads → Delete/Reset advertising ID, or Opt out of Ads Personalization).
+Regional rights (EEA/UK/California and similar): because we hold no personal data on any server, there is nothing on file to access, correct, or export on request. Ad-related identifiers are controlled through your device settings as above, not through us. If you believe this is inaccurate for your situation, contact us using the details in Section 12.
+
+11. Changes to this policy
+We may update this policy as the App changes — most notably when ads are actually turned on, or if analytics or new features are added later. The "Effective date" at the top will always reflect the latest version. Continued use of the App after an update means you accept the revised policy.
+
+12. Contact us
+Questions about this policy or your data can be sent to:
+
+nulltoken.gaming@gmail.com
