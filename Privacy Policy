@@ -1,3 +1,7 @@
+Gravity Dodge: Privacy Policy
+
+Effective date: December 10, 2026
+
 01. Who this policy covers
 This Privacy Policy applies to the mobile game Gravity Dodge (the "App"), developed by NullToken / PreFreeze ("we," "us," or "the developer"). It explains what information the App collects, how it is used, and the choices you have. By downloading or using the App, you agree to the practices described here.
 
@@ -9,8 +13,8 @@ The App saves a small local file on your device containing:
 
 Your high score
 The number of in-game coins you've collected
-Which cosmetic ball skins you've unlocked and which one is selected
-This data never leaves your device. It is not transmitted to us, to Google, or to any third party. It is only used to remember your progress between play sessions. It is included in whatever backup mechanism your device's operating system provides (e.g. your own Google account backup), which is controlled by you, not by us.
+Which character skins and background themes you've unlocked, and which ones are selected
+The App does not send this data to us or to anyone else. It is only used to remember your progress between play sessions. If you have backups turned on, your device's operating system may include this data in them (e.g. your own Google account backup). You control those backups, and we have no access to them.
 
 04. Information collected once ads are enabled Planned
 This section describes what will be true once the App integrates Google AdMob for advertising, as documented in the App's roadmap. It does not apply to the current build, which shows no ads.
@@ -23,22 +27,22 @@ Ad interaction data — such as which ads were shown, viewed, or clicked, and ba
 This information is collected by Google, not by us directly, and is subject to Google's Privacy Policy and (for the ad SDK specifically) Google AdMob's data disclosure. You can limit ad personalization at any time in your device settings (see Section 10).
 
 05. How information is used
-Locally stored progress data (Section 3) is used solely to run the game — restoring your score, coins, and skins when you reopen the App. Once ads are enabled, advertising data (Section 4) is used by Google to select, deliver, measure, and prevent fraud on the ads shown in the App, and to cap how often you see repeat ads. We do not use any information for profiling, marketing communications, or any purpose you haven't been told about here.
+Locally stored progress data (Section 3) is used solely to run the game — restoring your score, coins, skins, and themes when you reopen the App. Once ads are enabled, advertising data (Section 4) is used by Google to select, deliver, measure, and prevent fraud on the ads shown in the App, and to cap how often you see repeat ads. We do not use any information for profiling, marketing communications, or any purpose you haven't been told about here.
 
 06. Sharing of information
-We do not sell your information, because we do not collect any to sell. Currently, no data is shared with anyone, because none is transmitted off your device. Once ads are enabled, the advertising identifiers and interaction data described in Section 4 will be shared with Google (as the AdMob provider) and, through Google's ad exchange, potentially with third-party advertisers and ad-measurement partners, solely for ad delivery and measurement.
+We do not sell your information, because we do not collect any to sell. Currently, the App does not share data with anyone, because it does not transmit any. Once ads are enabled, the advertising identifiers and interaction data described in Section 4 will be shared with Google (as the AdMob provider) and, through Google's ad exchange, potentially with third-party advertisers and ad-measurement partners, solely for ad delivery and measurement.
 
 07. Data retention & deletion
-Local progress data stays on your device until you clear the App's storage or uninstall the App — either of which deletes it immediately and permanently. Because we operate no servers or accounts, there is no copy of your data anywhere for us to delete on request. Once ads are enabled, advertising identifier data is retained by Google according to Google's own retention practices; resetting your device's advertising ID (see Section 10) effectively severs any link to prior ad activity.
+Local progress data stays on your device until you clear the App's storage or uninstall the App — either of which deletes it from your device. If your device backed it up, a copy may remain in that backup, which you can delete through your device or Google account settings. Because we operate no servers or accounts, we hold no copy of your data to delete on request. Once ads are enabled, advertising identifier data is retained by Google according to Google's own retention practices; resetting your device's advertising ID (see Section 10) effectively severs any link to prior ad activity.
 
 08. Security
-Because the current build stores data only locally and transmits nothing, there is no data-in-transit to protect. Once ads are enabled, all communication with Google's ad services uses industry-standard encryption (HTTPS/TLS), handled entirely by the AdMob SDK.
+Because the current build stores data locally and transmits nothing, there is no data-in-transit to protect. Once ads are enabled, all communication with Google's ad services uses industry-standard encryption (HTTPS/TLS), handled entirely by the AdMob SDK.
 
 09. Children's privacy
 Gravity Dodge is not directed at children under 13 and we do not knowingly collect personal information from children. If the App's audience or content rating changes such that it is likely to be used by children, we will configure AdMob to request only non-personalized, child-directed ads for that audience in compliance with the Google Play Families Policy and the Children's Online Privacy Protection Act (COPPA), and will update this policy accordingly.
 
 10. Your rights & choices
-Access & deletion: since all progress data lives only on your device, you have full control — clear the App's storage or uninstall it to erase it instantly.
+Access & deletion: you have full control of your progress data — clear the App's storage or uninstall it to erase the data from your device, and manage any backup copy in your device or Google account settings.
 Ad personalization: once ads are enabled, you can opt out of personalized advertising or reset your advertising identifier at any time in your device settings (Android: Settings → Google → Ads → Delete/Reset advertising ID, or Opt out of Ads Personalization).
 Regional rights (EEA/UK/California and similar): because we hold no personal data on any server, there is nothing on file to access, correct, or export on request. Ad-related identifiers are controlled through your device settings as above, not through us. If you believe this is inaccurate for your situation, contact us using the details in Section 12.
 
